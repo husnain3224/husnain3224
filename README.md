@@ -1,16 +1,42 @@
-## Hi there 👋
+Hi, I'm Husnain Asad 👋
 
-<!--
-**husnain3224/husnain3224** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Graduate | Pakistan
 
-Here are some ideas to get you started:
+I'm currently developing practical skills in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+Python (Beginner)
+
+NumPy
+
+Pandas
+
+Matplotlib
+
+Scikit-learn
+
+OpenCV (Learning)
+
+Current Learning Goals
+
+Python programming and problem solving
+
+Machine Learning fundamentals
+
+Deep Learning with PyTorch
+
+Computer Vision applications
+
+Academic Projects
+
+University Management System
+
+AgroConnect – Agricultural Marketplace
+
+Current Focus
+
+Building practical AI projects and documenting my learning journey through GitHub.
+
+Learning by building. Improving through practice.
+
